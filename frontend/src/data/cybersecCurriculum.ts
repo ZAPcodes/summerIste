@@ -311,7 +311,8 @@ export const cybersecCurriculum: CurriculumWeekData[] = [
           { "id": "4-4-resource-1", "title": "OSINT Framework", "type": "documentation", "url": "https://osintframework.com/" },
           { "id": "4-4-resource-2", "title": "Top 15 OSINT Tools for Expert Intelligence Gathering", "type": "article", "url": "https://www.recordedfuture.com/threat-intelligence-101/tools-and-technologies/osint-tools" },
           { "id": "4-4-resource-3", "title": "Epieos, the ultimate OSINT tool", "type": "documentation", "url": "https://epieos.com/" },
-          { "id": "4-4-resource-4", "title": "FREE TOOLS | OSINT Combine | NexusXplore", "type": "documentation", "url": "https://www.osintcombine.com/tools" }
+          { "id": "4-4-resource-4", "title": "FREE TOOLS | OSINT Combine | NexusXplore", "type": "documentation", "url": "https://www.osintcombine.com/tools" },
+          { "id": "4-4-resource-5", "title": "UserSearch - public and premium username, email and phone research (freemium; account for full access)", "type": "documentation", "url": "https://usersearch.com/" }
         ]
       }
     ],
